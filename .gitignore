@@ -36,6 +36,7 @@ artifacts-v2.1
 *.db/
 tsconfig.tsbuildinfo
 docker/.env
+docker/broadcaster/.env
 docker/nwaku/.env
 docker/config.toml
 docker/docker-stack.yml

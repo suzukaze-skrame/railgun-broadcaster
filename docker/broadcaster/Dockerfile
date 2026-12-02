@@ -1,8 +1,8 @@
 ### base
-FROM node:lts-bullseye-slim AS base
+FROM node:22-bookworm-slim AS base
 ENV DEBIAN_FRONTEND=noninteractive
 
-RUN apt update && apt install -y --no-install-recommends jq build-essential netcat python3 && rm -rf /var/lib/apt/lists/*
+RUN apt update && apt install -y --no-install-recommends jq build-essential netcat-openbsd python3 && rm -rf /var/lib/apt/lists/*
 RUN corepack prepare yarn@1.22.19 --activate
 
 ### install

@@ -1,0 +1,28 @@
+services:
+  broadcaster:
+    image: broadcaster:latest
+    pull_policy: never
+    build:
+      context: ../..
+      dockerfile: docker/broadcaster/Dockerfile
+    command: ["npm", "start"]
+    environment:
+      - WAKU_RPC_URL
+      - HARDHAT_RPC_URL
+      - LEPTON_DB
+      - SETTINGS_DB
+      - POI_DB
+    secrets:
+      - MNEMONIC
+      - DB_ENCRYPTION_KEY
+    volumes:
+      - data:/mnt
+
+secrets:
+  MNEMONIC:
+    environment: MNEMONIC
+  DB_ENCRYPTION_KEY:
+    environment: DB_ENCRYPTION_KEY
+
+volumes:
+  data:
