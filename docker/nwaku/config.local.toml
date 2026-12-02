@@ -1,0 +1,22 @@
+# Match the RAILGUN Broadcaster's /waku/2/rs/0/1 relay topic.
+cluster-id = 0
+num-shards-in-network = 6
+shard = [0, 1, 2, 3, 4, 5]
+max-msg-size = "512KiB"
+
+relay = true
+filter = true
+lightpush = true
+store = false
+rln-relay = false
+discv5-discovery = false
+
+tcp-port = 60000
+websocket-support = true
+websocket-port = 8000
+
+rest = true
+rest-address = "0.0.0.0"
+rest-port = 8546
+rest-admin = true
+rest-relay-cache-capacity = 3000

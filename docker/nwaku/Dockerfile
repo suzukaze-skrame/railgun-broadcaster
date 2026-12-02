@@ -1,4 +1,4 @@
-FROM wakuorg/nwaku:v0.33.1
+FROM wakuorg/nwaku:v0.39.2
 
 RUN apk add curl jq websocat
-COPY ./config.toml /app
+COPY config.local.toml /app/config.toml

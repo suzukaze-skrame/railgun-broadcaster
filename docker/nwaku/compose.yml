@@ -1,0 +1,15 @@
+services:
+  nwaku:
+    image: railgun-nwaku:latest
+    pull_policy: never
+    build: .
+    platform: linux/amd64
+    command:
+      - --config-file=/app/config.toml
+      - --listen-address=0.0.0.0
+      - --nat=extip:${EXTIP}
+      - --nodekey=${NODEKEY_1}
+    ports:
+      - "127.0.0.1:8546:8546"
+      - "127.0.0.1:60000:60000"
+      - "127.0.0.1:8000:8000"
