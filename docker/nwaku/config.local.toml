@@ -7,7 +7,7 @@ max-msg-size = "512KiB"
 relay = true
 filter = true
 lightpush = true
-store = false
+store = true
 rln-relay = false
 discv5-discovery = false
 

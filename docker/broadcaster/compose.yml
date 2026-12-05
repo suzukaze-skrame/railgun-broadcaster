@@ -1,5 +1,6 @@
 services:
   broadcaster:
+    container_name: broadcaster
     image: broadcaster:latest
     pull_policy: never
     build:

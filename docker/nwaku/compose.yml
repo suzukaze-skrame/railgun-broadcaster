@@ -1,5 +1,6 @@
 services:
   nwaku:
+    container_name: nwaku
     image: railgun-nwaku:latest
     pull_policy: never
     build: .
