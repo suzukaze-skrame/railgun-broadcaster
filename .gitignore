@@ -46,3 +46,6 @@ docker/custom.yml
 docker/UPDATED
 
 *.bak
+
+# OS generated files
+.DS_Store
